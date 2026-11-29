@@ -4,7 +4,7 @@
 
 **作業題目：Static Visualization Using D3.js**
 
-**GitHub 專案網址：[https://github.com/fju-csie-vis/1151VIS-HW1-414085105--/tree/main](https://github.com/fju-csie-vis/1151VIS-HW1-414085105--/tree/main)**
+**GitHub 專案網址：[https://github.com/fju-csie-vis/1151VIS-HW1-414085105-YinSiaoChen/tree/main](https://github.com/fju-csie-vis/1151VIS-HW1-414085105-YinSiaoChen/tree/main)**
 
 本專案使用 D3.js 7.9.0 將官方人口資料繪製為水平長條圖，呈現臺北市 12 個行政區的人口密度排名與差距。
 
