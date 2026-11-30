@@ -6,6 +6,8 @@
 
 **GitHub 專案網址：[https://github.com/fju-csie-vis/1151VIS-HW1-414085105-YinSiaoChen/tree/main](https://github.com/fju-csie-vis/1151VIS-HW1-414085105-YinSiaoChen/tree/main)**
 
+**線上展示：[https://fju-csie-vis.github.io/1151VIS-HW1-414085105-YinSiaoChen/](https://fju-csie-vis.github.io/1151VIS-HW1-414085105-YinSiaoChen)**
+
 本專案使用 D3.js 7.9.0 將官方人口資料繪製為水平長條圖，呈現臺北市 12 個行政區的人口密度排名與差距。
 
 ## 專案截圖
